@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Yaretzy Giovanna H.M.</title>
+    <style>
+        /* Estilos generales y fuentes */
+        body {
+		
+		
+            /* ... */
+            background-color: #C8A2CB; /* Un gris azulado muy suave */
+            /* ... */
+        }
+	
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+
+            /* --- ESTILOS DE FONDO AÑADIDOS/MODIFICADOS --- */
+            background-color: #C8A2C8; /* Color de fallback */
+            background-image: img('yo.jpg'); */
+            background-size: cover; /* Cubre todo el fondo */
+            background-attachment: fixed; /* Mantiene la imagen fija al hacer scroll */
+            /* ------------------------------------------- */
+        }
+
+        .cv-container {
+            width: 800px;
+            background-color: #C8A2C8; /* El CV sigue siendo blanco para la legibilidad */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            margin: 30px 0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* --- Header (Datos Personales) --- */
+        .header {
+            background-color: #808080; /* Color principal azul */
+            color: #ffffff;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            margin-top: 10px;
+            font-size: 1em;
+        }
+
+        /* --- Contenido Principal --- */
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #eeeeee;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .section h2 {
+            color: #007bff;
+            border-left: 5px solid #ffc107;
+            padding-left: 10px;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        /* Estilo para listas y párrafos */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        /* Estilos específicos de secciones */
+
+        /* Experiencia Académica */
+        .academic-entry {
+            margin-bottom: 15px;
+            padding-left: 15px;
+            border-left: 2px solid #ced4da;
+        }
+
+        .academic-entry strong {
+            display: block;
+            font-size: 1.1em;
+            color: #333;
+        }
+
+        .academic-entry span {
+            font-style: italic;
+            color: #555;
+            font-size: 0.9em;
+        }
+
+        /* Hobbies y Metas (Lista en línea) */
+        .hobbies-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .hobbies-list li {
+            background-color: #e9ecef;
+            padding: 5px 15px;
+            border-radius: 20px;
+            color: #495057;
+            font-weight: 500;
+        }
+
+        /* Estilo para la Foto (Si se llegara a usar) */
+        .profile-picture {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffc107;
+            margin-bottom: 15px;
+            background-color: #ffffff; 
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <header class="header">
+            <div class="profile-picture" alt="Foto de Perfil"></div>
+            
+            <h1>Yaretzy Giovanna Herrera Martínez</h1>
+            <div class="contact-info">
+                <span>📍 Domicilio: Heroes Tecamac, Sexta sección, circuito 13, manzana 32, lote 16, casa 4.</span> <br>
+                <span>🎂 Edad: 17 años</span>
+            </div>
+        </header>
+
+        <div class="content">
+
+            <section class="section">
+                <h2>📚 Experiencia Académica</h2>
+                
+                <div class="academic-entry">
+                    <strong>Preparatoria / Bachillerato</strong>
+                    <span>[Centro de Bachillerato Tecnológico Industrial y de Servicios no.29] | [Av. Insurgentes s/n, Col, Insurgentes Sur s/n, Ejidal Emiliano Zapata, 55024 Ecatepec de Morelos, Méx.] | [5to Semestre]</span>
+                </div>
+
+                <div class="academic-entry">
+                    <strong>Secundaria</strong>
+                    <span>[Gabriela Mistral no.203] | [Manzana 031, Col. Héroes de Tecamac, 55763 Ojo de Agua, Méx.] | [2022]</span>
+                </div>
+
+                <div class="academic-entry">
+                    <strong>Primaria</strong>
+                    <span>[Escuela Primaria Enrique C. Rebsamen] | [Calle Plutarco Elias Calles Manzana 031 II, Col. Héroes de Tecamac, 55764 Ojo de Agua, Méx.] | [2019]</span>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>🎨 Hobbies, Gustos e Intereses</h2>
+                <ul class="hobbies-list">
+                    <li>Dibujar</li>
+                    <li>Cocinar</li>
+                    <li>Pintar</li>
+                    <li>Escuchar música</li>
+                    <li>Ver series y películas</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>🎯 Mis Metas (Objetivo Personal y Profesional)</h2>
+                <p>Mis objetivos principales son:</p>
+                <ul>
+                    <li>*Ser más productiva:* enfocar mis esfuerzos en la optimización del tiempo y la mejora continua de mis habilidades.</li>
+                    <li>*Estudiar una carrera profesional en Gastronomía:* adquirir una formación sólida para desarrollar mis habilidades culinarias y creativas.</li>
+                    <li>*Viajar a distintos lugares:* explorar diversas culturas y cocinas del mundo, ampliando mi perspectiva y conocimiento.</li>
+                </ul>
+            </section>
+        </div>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum - María Fernanda De la Rosa Dimas</title>
+
+  <style>
+    /* ====== ESTILOS BASE ====== */
+    :root {
+      --rosa: #e91e63;
+      --rosa-claro: #fce4ec;
+      --gris: #555;
+      --blanco: #fff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: var(--blanco);
+      color: var(--gris);
+      overflow-x: hidden;
+    }
+
+    /* ====== SECCIÓN PRINCIPAL (HERO) ====== */
+    header {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      /* 👇 Cambia esta línea para usar una imagen local */
+      background-image: url("fondo.jpg");
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(233, 30, 99, 0.4);
+    }
+
+    header h1, header p, header img {
+      position: relative;
+      z-index: 1;
+    }
+
+    header img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s ease-out forwards;
+    }
+
+    header h1 {
+      color: var(--blanco);
+      font-size: 36px;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1.2s ease-out forwards;
+    }
+
+    header p {
+      color: var(--blanco);
+      font-size: 18px;
+      margin-top: 10px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1.4s ease-out forwards;
+    }
+
+    /* ====== CONTENIDO ====== */
+    main {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 60px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    section h2 {
+      font-size: 24px;
+      color: var(--rosa);
+      margin-bottom: 15px;
+      position: relative;
+    }
+
+    section h2::after {
+      content: "";
+      width: 60px;
+      height: 3px;
+      background-color: var(--rosa);
+      display: block;
+      margin-top: 5px;
+    }
+
+    p, li {
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background-color: var(--rosa);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 25px;
+      font-size: 14px;
+      margin: 5px 5px 0 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: var(--rosa-claro);
+      color: #444;
+      font-size: 14px;
+    }
+
+    /* ====== ANIMACIONES ====== */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+      header {
+        height: 80vh;
+      }
+      header h1 {
+        font-size: 26px;
+      }
+      header img {
+        width: 130px;
+        height: 130px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== ENCABEZADO CON IMAGEN ====== -->
+  <header>
+    <!-- 👇 Cambia “foto.jpg” por tu imagen del escritorio -->
+    <img src="foto.jpg" alt="Foto de María Fernanda De la Rosa Dimas">
+    <h1>María Fernanda De la Rosa Dimas</h1>
+    <p>17 años · Aprendiz en sistemas</p>
+  </header>
+
+  <!-- ====== CUERPO ====== -->
+  <main>
+    <section>
+      <h2>Perfil Profesional</h2>
+      <p>Estudiante apasionada por la tecnología y el aprendizaje continuo. Con conocimientos en desarrollo web, redes y mantenimiento de equipos. Busco desarrollar mis habilidades y formar parte de proyectos innovadores.</p>
+    </section>
+
+    <section>
+      <h2>Experiencia Escolar</h2>
+      <ul>
+        <li><strong>Proyecto:</strong> Creación de página web para tienda escolar (HTML, CSS).</li>
+        <li><strong>Soporte técnico:</strong> Mantenimiento e instalación de software en el laboratorio de cómputo.</li>
+        <li><strong>Colaboración:</strong> Trabajo en equipo en proyectos de programación y diseño.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Educación</h2>
+      <ul>
+        <li><strong>Preparatoria (actual):</strong> Especialidad en informática.</li>
+        <li><strong>Cursos:</strong> HTML y CSS básico, Mantenimiento de PC, Redes locales.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Habilidades</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Javascript (básico)</span>
+        <span>Ofimática</span>
+        <span>Trabajo en equipo</span>
+        <span>Comunicación</span>
+        <span>Responsabilidad</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Idiomas</h2>
+      <ul>
+        <li>Español — Nativo</li>
+        <li>Inglés — Básico</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Referencias</h2>
+      <p>Prof. Carlos Durán — Profesor de sistemas</p>
+    </section>
+
+    <section>
+      <h2>Logros</h2>
+      <ul>
+        <li>Participación destacada en feria de ciencias escolar.</li>
+        <li>Reconocimiento por desempeño académico en materias tecnológicas.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Currículum creado por María Fernanda De la Rosa Dimas · Noviembre 2025
+  </footer>
+
+  <script>
+    // ====== EFECTO SCROLL (REVELAR SECCIONES) ======
+    const secciones = document.querySelectorAll('section');
+    const mostrarAlScroll = () => {
+      const trigger = window.innerHeight * 0.85;
+      secciones.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < trigger) sec.classList.add('visible');
+      });
+    };
+    window.addEventListener('scroll', mostrarAlScroll);
+    mostrarAlScroll();
+  </script>
+
+</body>
+</html>
+    </div>
+</body>
+</html>
